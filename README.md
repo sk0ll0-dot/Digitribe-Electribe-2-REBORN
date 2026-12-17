@@ -1,3 +1,4 @@
+<img width="5120" height="3840" alt="IMG260514-172551-000014F" src="https://github.com/user-attachments/assets/6c89c8d5-2333-476c-b758-acfbf3c03b43" />
 # Digitribe · Electribe 2 REBORN
 <img width="528" height="272" alt="2" src="https://github.com/user-attachments/assets/bb93d5d3-4137-4322-bb0d-a8ec7799b35c" />
 <img width="528" height="272" alt="1" src="https://github.com/user-attachments/assets/acb46142-69c2-495c-9a1f-6176a709180d" />
