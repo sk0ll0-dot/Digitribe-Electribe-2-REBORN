@@ -1,4 +1,4 @@
-<img width="5120" height="3840" alt="IMG260514-172551-000014F" src="https://github.com/user-attachments/assets/6c89c8d5-2333-476c-b758-acfbf3c03b43" />
+
 # Digitribe · Electribe 2 REBORN
 <img width="528" height="272" alt="2" src="https://github.com/user-attachments/assets/bb93d5d3-4137-4322-bb0d-a8ec7799b35c" />
 <img width="528" height="272" alt="1" src="https://github.com/user-attachments/assets/acb46142-69c2-495c-9a1f-6176a709180d" />
@@ -10,7 +10,7 @@
 # NONE OF THIS COULD HAVE BEEN DONE WITHOUT BANGCORRUPT BREAKING THE CHAINS OF THE ELECTRIBE IN THE FIRST PLACE, NEVER FORGET THIS
 
 Digitribe is alternative firmware for the KORG Electribe 2 Sampler (E2S). Digitribe Studio is its desktop companion. It sets up the E2S, edits sounds, maps ten-hit kits, backs up projects and reads diagnostics. Studio never writes the E2S internal flash.
-
+<img width="5120" height="3840" alt="IMG260514-172551-000014F" src="https://github.com/user-attachments/assets/6c89c8d5-2333-476c-b758-acfbf3c03b43" />
 ## Download Studio 2.5 · 91r2 rev2
 
 [Windows x64](Digitribe-Studio-2.5-91r2-rev2-Windows.zip) · [Linux x64](Digitribe-Studio-2.5-91r2-rev2-Linux.zip) · [Mac Intel and Apple silicon](Digitribe-Studio-2.5-91r2-rev2-macOS.zip) · [Release guide (PDF)](Manual-91r2-rev2.pdf) · [Full Studio manual (PDF)](Manual.pdf) · [SHA-256](SHA256SUMS-91r2-rev2.txt)
