@@ -2,6 +2,10 @@
 
 **Publisher: Sk0ll0 Tek** · Firmware 91r2 · Studio 2.5 · 91r2 rev2 · Experimental
 
+# BUONASSSSEEEEEEEEEEEEEEEEERAAAA 
+
+# NONE OF THIS COULD HAVE BEEN DONE WITHOUT BANGCORRUPT BREAKING THE CHAINES OF THE ELECTRIBE IN THE FIRST PLACE, NEVER FORGET THIS
+
 Digitribe is alternative firmware for the KORG Electribe 2 Sampler (E2S). Digitribe Studio is its desktop companion. It sets up the E2S, edits sounds, maps ten-hit kits, backs up projects and reads diagnostics. Studio never writes the E2S internal flash.
 
 ## Download Studio 2.5 · 91r2 rev2
