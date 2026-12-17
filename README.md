@@ -56,6 +56,22 @@ Studio opens on **Start here**. Pick what you want to do; every tab lists its st
 | e2 synth dual boot and USB boot | Simulation only: Hacktribe's published synth hash reproduced, hook emulation on the synth image, page tests |
 | **USB boot on real hardware, any e2 synth use** | **Untested** |
 
+#### Safety checks before release (rev3)
+
+Run on the exact files in this repository, including the Linux app taken from its ZIP:
+
+| Check | Result |
+| --- | --- |
+| Boot hook on the sampler image: reaches Digitribe; with no card, no file, a bad trailer or a bad CRC it boots plain Hacktribe | 24/24 pass |
+| Boot hook on the synth image (same cases) | 24/24 pass |
+| Synth file = Hacktribe synth body + the hook, nothing else changed; checksum valid | 8/8 pass |
+| Studio refuses unknown files and unknown devices; restore backup matches the original | pass |
+| Full Studio test through the released Linux app | 73/73 pass |
+| All 5 languages switch and return to English exactly | pass |
+| SHA-256 of every download | 8/8 OK |
+
+Studio never writes the internal flash. The KORG updater writes the file you make. Keep the restore backup Studio gives you.
+
 No KORG firmware, no SYSTEM.VSB and no Hacktribe patch is included. Manufacturer files are available only from [KORG Support](https://www.korg.com/us/support/download/).
 
 ## SD card kit
