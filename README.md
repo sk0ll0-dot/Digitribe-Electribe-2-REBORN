@@ -1,1 +1,72 @@
-# Digitribe-Electribe-2-REBORN
+# Digitribe · Electribe 2 REBORN
+
+**Publisher: Sk0ll0 Tek** · Firmware 91r2 · Studio 2.5 · 91r2 rev2 · Experimental
+
+Digitribe is alternative firmware for the KORG Electribe 2 Sampler (E2S). Digitribe Studio is its desktop companion. It sets up the E2S, edits sounds, maps ten-hit kits, backs up projects and reads diagnostics. Studio never writes the E2S internal flash.
+
+## Download Studio 2.5 · 91r2 rev2
+
+[Windows x64](Digitribe-Studio-2.5-91r2-rev2-Windows.zip) · [Linux x64](Digitribe-Studio-2.5-91r2-rev2-Linux.zip) · [Mac Intel and Apple silicon](Digitribe-Studio-2.5-91r2-rev2-macOS.zip) · [Release guide (PDF)](Manual-91r2-rev2.pdf) · [Full Studio manual (PDF)](Manual.pdf) · [SHA-256](SHA256SUMS-91r2-rev2.txt)
+
+1. Extract the whole ZIP.
+2. Start the app:
+   * **Windows:** `Digitribe.exe`. SmartScreen may warn: More info → Run anyway.
+   * **macOS:** `Digitribe.app`. The first time, right-click → Open.
+   * **Linux:** `./Digitribe`.
+3. Studio opens in Chrome, Edge or Chromium. Allow MIDI with SysEx when asked.
+
+Studio opens on **Start here**. Pick what you want to do; every tab lists its steps in order.
+
+| What your E2S shows at power-on, no card inside | Use in Studio |
+| --- | --- |
+| KORG logo, normal sampler (stock 2.02) | **Dual boot** once. Bring your own `hacktribe-2.patch` from the Hacktribe repository. |
+| Hacktribe screen | **Dual boot** for a permanent install, or **USB boot** to try Digitribe with no card |
+| Digitribe starts when the card is in | **Update** for new builds; Samples, Kit, Engine and Projects for music |
+
+### New in 91r2 rev2
+
+* **Clearer menu.** A Start page, and ten tabs in four groups: Start · Set up the E2S · Make music · Keep it running.
+* **Dual boot.** Makes the dual-boot SYSTEM.VSB from your own stock KORG 2.02 or Hacktribe 2 file. Studio checks it by SHA-256. The result is always `40c0b6c6…`. Your E2S's own system update installs it.
+* **USB boot.** Starts Digitribe 91r2 over one USB cable, with no SD card and nothing installed. Switching off returns to Hacktribe. DIN boot with a card is under Advanced.
+* **Firmware 91r2.** Build 91 plus USB-boot support. It behaves like 91r1 when started from the card.
+* **Report a bug** box in Studio, and the soundtrack is back.
+
+### Status
+
+| Item | Evidence |
+| --- | --- |
+| Dual-boot output, sha `40c0b6c6` | Tested in simulation. The same hook runs on the developer's E2S. |
+| USB boot protocol, stage and 91r2 app path | Tested against a simulated E2S and an ARM emulator |
+| Linux app | Run, and the full page test passed through it |
+| Windows and macOS apps | Cross-compiled. Not run natively. Unsigned / unnotarized. |
+| **USB boot on real hardware** | **Untested** |
+
+No KORG firmware, no SYSTEM.VSB and no Hacktribe patch is included. Manufacturer files are available only from [KORG Support](https://www.korg.com/us/support/download/).
+
+## SD card kit
+
+[Digitribe 91r2 SD kit](Digitribe91r2-SD-kit-rev2.zip) is a blank card layout with Digitribe 91r2, the boot selector and the embedded Pulse 10 kit. It is for an E2S with the dual boot installed. Read START.txt first, and copy the contents of SD-ROOT to an empty spare FAT32 card. With no card, Studio's USB boot starts the same 91r2 over USB.
+
+## Source
+
+* [Digitribe Studio 2.5 · 91r2 rev2 source](Digitribe-Studio-91r2-rev2-source.zip): the Studio page, desktop wrapper, USB-boot stage and dual-boot hook
+* [Digitribe 91r2 firmware source](Digitribe91r2-firmware-source-rev2.zip): the E2S app and DSP engine, with build instructions
+
+## Report a bug
+
+1. Stop and disarm. On the E2S, choose **MENU → Self test** and press **Right**. Wait for *Done* or *Check*.
+2. In Studio, open **Live logs** and choose **Run USB checks + export**. A JSON file downloads. For Dual boot or USB boot problems, also copy the text from that tab's status box.
+3. Email the JSON to **[sk0ll0tek@gmail.com](mailto:sk0ll0tek@gmail.com?subject=Digitribe%20bug%20report)** with the subject *Digitribe bug report*. Include:
+   * what you did, what you expected and what happened;
+   * your computer (Windows, macOS or Linux) and browser;
+   * the Studio version (shown at the top of Studio);
+   * what your E2S starts (stock, Hacktribe or dual boot).
+
+Send logs only to this address. Don't post them publicly.
+
+## Credits and licence
+
+* **Digitribe** and **Digitribe Studio**: Sk0ll0 Tek (publisher of every file in this release).
+* Built on **Freetribe** by bangcorrupt and contributors (AGPL-3.0-or-later). Runs on **Hacktribe 2**.
+* Studio soundtrack: **Team AiR – Digital Insanity (Welcome To Our World)**, a tribute to Team AiR. All rights to the track belong to its authors.
+* Licence: [AGPL-3.0-or-later](LICENSE). Fonts: see FONT-LICENSE.txt inside the Studio ZIPs.
