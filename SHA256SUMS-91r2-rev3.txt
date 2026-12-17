@@ -1,0 +1,9 @@
+# Publisher: Sk0ll0 Tek
+e385f4d469dedbf19c304f1778c5ff0e620d9271b704404ca95e14dcc91d872d  Digitribe-Studio-2.5-91r2-rev3-Linux.zip
+aa92d41b1c551addf4be19e103282a617ffb80d6a74769755848780794706b4e  Digitribe-Studio-2.5-91r2-rev3-Windows.zip
+4654d9938e9f8cc3cc144066c4ce452a67db62cb41532c3d5157476a4d80fc51  Digitribe-Studio-2.5-91r2-rev3-macOS.zip
+4b9d2f4a69ae4370e63bc5635ea2475dc2f8397eb2e1c2bc1847661b78662c23  Digitribe-Studio-91r2-rev3-source.zip
+6515f2ac99aa0aa12b8a228960476dc2cd736fe11e4450a6ece5e1414936dbd2  Digitribe91r2-SD-kit-rev2.zip
+7f090d0ef801d2b56e450b586eb7b699d55c2dbe00bab13942c9a9eece20622f  Digitribe91r2-firmware-source-rev2.zip
+ed365e9513c46e23d582c1a6677fe662ad9dd6851f486ddcd5bae070a2dcdc2a  Manual-91r2-rev3.pdf
+939a8bc3f064656dc8a77dbc2d7f11a6bc37adb53715deef149c69d4efa3e941  Manual.pdf

@@ -3,17 +3,19 @@
 <img width="528" height="272" alt="2" src="https://github.com/user-attachments/assets/bb93d5d3-4137-4322-bb0d-a8ec7799b35c" />
 <img width="528" height="272" alt="1" src="https://github.com/user-attachments/assets/acb46142-69c2-495c-9a1f-6176a709180d" />
 
-**Publisher: Sk0ll0 Tek** · Firmware 91r2 · Studio 2.5 · 91r2 rev2 · Experimental
+**Publisher: Sk0ll0 Tek** · Firmware 91r2 · Studio 2.5 · 91r2 rev3 · Experimental
 
 **BUONASSSSEEEEEEEEEEEEEEEEERAAAA** 
 
 # NONE OF THIS COULD HAVE BEEN DONE WITHOUT BANGCORRUPT BREAKING THE CHAINS OF THE ELECTRIBE IN THE FIRST PLACE, NEVER FORGET THIS
 
-Digitribe is alternative firmware for the KORG Electribe 2 Sampler (E2S). Digitribe Studio is its desktop companion. It sets up the E2S, edits sounds, maps ten-hit kits, backs up projects and reads diagnostics. Studio never writes the E2S internal flash.
+Digitribe is alternative firmware for the KORG Electribe 2 Sampler (E2S) and Electribe 2 Synth (e2). Digitribe Studio is its desktop companion. It sets up the E2S, edits sounds, maps ten-hit kits, backs up projects and reads diagnostics. Studio never writes the E2S internal flash.
 <img width="5120" height="3840" alt="IMG260514-172551-000014F" src="https://github.com/user-attachments/assets/6c89c8d5-2333-476c-b758-acfbf3c03b43" />
-## Download Studio 2.5 · 91r2 rev2
+## Download Studio 2.5 · 91r2 rev3
 
-[Windows x64](Digitribe-Studio-2.5-91r2-rev2-Windows.zip) · [Linux x64](Digitribe-Studio-2.5-91r2-rev2-Linux.zip) · [Mac Intel and Apple silicon](Digitribe-Studio-2.5-91r2-rev2-macOS.zip) · [Release guide (PDF)](Manual-91r2-rev2.pdf) · [Full Studio manual (PDF)](Manual.pdf) · [SHA-256](SHA256SUMS-91r2-rev2.txt)
+**Get it from [Releases](https://github.com/sk0ll0-dot/Digitribe-Electribe-2-REBORN/releases/latest)**, or use the links below.
+
+[Windows x64](Digitribe-Studio-2.5-91r2-rev3-Windows.zip) · [Linux x64](Digitribe-Studio-2.5-91r2-rev3-Linux.zip) · [Mac Intel and Apple silicon](Digitribe-Studio-2.5-91r2-rev3-macOS.zip) · [Release guide (PDF)](Manual-91r2-rev3.pdf) · [Full Studio manual (PDF)](Manual.pdf) · [SHA-256](SHA256SUMS-91r2-rev3.txt)
 
 1. Extract the whole ZIP.
 2. Start the app:
@@ -26,9 +28,14 @@ Studio opens on **Start here**. Pick what you want to do; every tab lists its st
 
 | What your E2S shows at power-on, no card inside | Use in Studio |
 | --- | --- |
-| KORG logo, normal sampler (stock 2.02) | **Dual boot** once. Bring your own `hacktribe-2.patch` from the Hacktribe repository. |
+| KORG logo, normal sampler or synth (stock) | **Dual boot** once, choosing Sampler or Synth. Bring your own `hacktribe-2.patch` from the Hacktribe repository and the E2S 2.02 system update from KORG. |
 | Hacktribe screen | **Dual boot** for a permanent install, or **USB boot** to try Digitribe with no card |
 | Digitribe starts when the card is in | **Update** for new builds; Samples, Kit, Engine and Projects for music |
+
+### New in 91r2 rev3
+
+* **Electribe 2 Synth (e2).** The Dual boot tab now makes the dual boot for the e2 synth too: choose *Electribe 2 Synth* in step 1. The firmware is byte-for-byte the sampler dual boot with Hacktribe's synth header (sha256 `c61aacc5…`). USB boot and DIN boot accept the synth identity. **Simulation-tested only.** No e2 synth was available.
+* **Five languages.** English, Italiano, Español, Français and Deutsch, from the menu at the top of Studio. The first time, Studio follows your computer's language.
 
 ### New in 91r2 rev2
 
@@ -46,7 +53,8 @@ Studio opens on **Start here**. Pick what you want to do; every tab lists its st
 | USB boot protocol, stage and 91r2 app path | Tested against a simulated E2S and an ARM emulator |
 | Linux app | Run, and the full page test passed through it |
 | Windows and macOS apps | Cross-compiled. Not run natively. Unsigned / unnotarized. |
-| **USB boot on real hardware** | **Untested** |
+| e2 synth dual boot and USB boot | Simulation only: Hacktribe's published synth hash reproduced, hook emulation on the synth image, page tests |
+| **USB boot on real hardware, any e2 synth use** | **Untested** |
 
 No KORG firmware, no SYSTEM.VSB and no Hacktribe patch is included. Manufacturer files are available only from [KORG Support](https://www.korg.com/us/support/download/).
 
@@ -56,7 +64,7 @@ No KORG firmware, no SYSTEM.VSB and no Hacktribe patch is included. Manufacturer
 
 ## Source
 
-* [Digitribe Studio 2.5 · 91r2 rev2 source](Digitribe-Studio-91r2-rev2-source.zip): the Studio page, desktop wrapper, USB-boot stage and dual-boot hook
+* [Digitribe Studio 2.5 · 91r2 rev3 source](Digitribe-Studio-91r2-rev3-source.zip): the Studio page, desktop wrapper, USB-boot stage and dual-boot hook
 * [Digitribe 91r2 firmware source](Digitribe91r2-firmware-source-rev2.zip): the E2S app and DSP engine, with build instructions
 
 ## Report a bug
